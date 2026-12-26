@@ -1,0 +1,22 @@
+SALES DATA ANALYSIS REPORT
+============================
+
+Data coverage
+Source files imported: 3
+Rows loaded: 104
+Missing cells identified before cleaning: 8
+Exact duplicate rows removed: 3
+Invalid rows removed: 4
+Rows retained for analysis: 97
+Missing product/city labels are recorded as 'Unknown'. Rows with missing/invalid dates, quantities, or prices are excluded.
+
+Business findings
+Total revenue: INR 5,379,950.00
+Total orders (cleaned transaction rows): 97
+Average order value: INR 55,463.40
+Best-selling product by units: Mouse
+Highest-revenue product: Mobile
+Top-performing city by revenue: Coimbatore
+Highest-revenue month: 2026-03
+
+All figures are calculated from the included illustrative sample data; they are not real business results.

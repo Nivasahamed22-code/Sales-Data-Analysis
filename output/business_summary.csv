@@ -1,0 +1,13 @@
+metric,value,notes
+source_files_imported,3,Monthly CSV files loaded
+raw_rows,104,Rows combined before cleaning
+missing_cells_before_cleaning,8,Missing values in required columns
+duplicates_removed,3,Exact duplicate rows removed
+invalid_rows_removed,4,Invalid dates or non-positive/missing numeric values
+cleaned_rows,97,Valid transaction rows used as orders
+total_revenue_inr,5379950.0,Sum of quantity multiplied by price
+average_order_value_inr,55463.4,Revenue divided by cleaned transaction rows
+best_selling_product,Mouse,Product with the greatest total units sold
+highest_revenue_product,Mobile,Product with the greatest total revenue
+top_performing_city,Coimbatore,City with the greatest total revenue
+highest_revenue_month,2026-03,Month with the greatest total revenue

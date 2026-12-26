@@ -1,0 +1,8 @@
+city,sales,quantity,orders
+Coimbatore,992500.0,39,12
+Chennai,979620.0,147,18
+Delhi,972840.0,107,17
+Hyderabad,826480.0,68,15
+Bangalore,804000.0,96,15
+Mumbai,647510.0,101,18
+Unknown,157000.0,4,2

@@ -1,0 +1,12 @@
+product,quantity,sales,orders
+Mobile,68,1556100.0,13
+Laptop,27,1533000.0,13
+Tablet,42,834700.0,12
+Monitor,48,694100.0,12
+Headphones,105,202400.0,12
+Smartwatch,15,136000.0,3
+Keyboard,90,123710.0,12
+Printer,9,118000.0,3
+Mouse,120,89740.0,12
+Power Bank,33,82900.0,3
+Unknown,5,9300.0,2
