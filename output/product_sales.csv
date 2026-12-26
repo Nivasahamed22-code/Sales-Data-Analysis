@@ -1,12 +1,11 @@
 product,quantity,sales,orders
-Mobile,68,1556100.0,13
-Laptop,27,1533000.0,13
-Tablet,42,834700.0,12
-Monitor,48,694100.0,12
-Headphones,105,202400.0,12
-Smartwatch,15,136000.0,3
-Keyboard,90,123710.0,12
-Printer,9,118000.0,3
-Mouse,120,89740.0,12
-Power Bank,33,82900.0,3
-Unknown,5,9300.0,2
+Mobile,132,3181063.05,18
+Smartwatch,123,1127485.45,15
+Tablet,112,2298975.8000000003,15
+Headphones,111,228088.91,15
+Keyboard,99,140632.4,15
+Speaker,99,347910.43,15
+Mouse,96,75309.52,15
+Monitor,95,1481503.42,15
+Printer,93,1263083.38,15
+Laptop,87,4864849.23,15

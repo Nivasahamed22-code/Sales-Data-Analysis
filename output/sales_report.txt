@@ -1,22 +1,22 @@
 SALES DATA ANALYSIS REPORT
 ============================
 
-Data coverage
-Source files imported: 3
-Rows loaded: 104
-Missing cells identified before cleaning: 8
-Exact duplicate rows removed: 3
-Invalid rows removed: 4
-Rows retained for analysis: 97
-Missing product/city labels are recorded as 'Unknown'. Rows with missing/invalid dates, quantities, or prices are excluded.
+Data cleaning
+Rows loaded: 165
+Missing cells identified: 12
+Duplicate rows removed: 3
+Invalid rows removed: 6
+Valid rows analyzed: 156
+Missing product labels retained as Unknown: 3
+Missing city labels retained as Unknown: 3
 
 Business findings
-Total revenue: INR 5,379,950.00
-Total orders (cleaned transaction rows): 97
-Average order value: INR 55,463.40
-Best-selling product by units: Mouse
-Highest-revenue product: Mobile
-Top-performing city by revenue: Coimbatore
+Total revenue: INR 16,204,188.35
+Total orders (cleaned transaction rows): 156
+Average order value: INR 103,873.00
+Best-selling product by units: Mobile
+Highest-revenue product: Laptop
+Top-performing city by revenue: Pune
 Highest-revenue month: 2026-03
 
-All figures are calculated from the included illustrative sample data; they are not real business results.
+Results use illustrative, seeded sample data and are not real business results.
